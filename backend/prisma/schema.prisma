@@ -18,3 +18,17 @@ model User {
   email String  @unique
   name  String?
 }
+
+model Candidate {
+  id          Int      @id @default(autoincrement())
+  nombre      String
+  apellido    String
+  correo      String
+  telefono    String
+  direccion   String?
+  educacion   Json?    // Array de objetos de educación
+  experiencia Json?    // Array de objetos de experiencia laboral
+  cvPath      String?  // Ruta del archivo CV
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+}

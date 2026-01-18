@@ -27,3 +27,6 @@ yarn-error.log*
 
 # .env
 
+# Uploads
+**/uploads
+backend/uploads
